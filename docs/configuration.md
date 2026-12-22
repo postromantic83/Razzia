@@ -7,7 +7,7 @@ Razzia is configured in two places:
 
 ## Environment variables
 
-Copy [`.env.example`](../.env.example) to `.env` at the root of the project:
+Copy [`.env.example`](../.env) to `.env` at the root of the project:
 
 ```bash
 MANAGER_PASSWORD=your-password

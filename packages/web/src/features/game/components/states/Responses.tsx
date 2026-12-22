@@ -54,7 +54,7 @@ const Responses = ({ data }: Props) => {
   if (ResponsesComponent) {
     return (
       <div className="flex h-full flex-1 flex-col items-center justify-center gap-8 pb-4">
-        <h2 className="text-center text-2xl font-bold text-white drop-shadow-lg md:text-4xl lg:text-5xl">
+        <h2 className="rounded-lg bg-white px-6 py-3 text-center text-2xl font-bold text-black md:text-4xl lg:text-5xl">
           {question}
         </h2>
         <ResponsesComponent data={data} />
@@ -66,7 +66,7 @@ const Responses = ({ data }: Props) => {
   return (
     <div className="flex h-full flex-1 flex-col justify-between">
       <div className="mx-auto inline-flex h-full w-full max-w-7xl flex-1 flex-col items-center justify-center gap-5">
-        <h2 className="text-center text-2xl font-bold text-white drop-shadow-lg md:text-4xl lg:text-5xl">
+        <h2 className="rounded-lg bg-white px-6 py-3 text-center text-2xl font-bold text-black md:text-4xl lg:text-5xl">
           {question}
         </h2>
 

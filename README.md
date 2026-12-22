@@ -88,7 +88,7 @@ pnpm install
 2. Create your `.env` and set `MANAGER_PASSWORD` in it. `WEB_PORT` (default `3000`) and `SOCKET_PORT` (default `3001`) are optional:
 
 ```bash
-cp .env.example .env
+cp .env .env
 ```
 
 3. Build and start:

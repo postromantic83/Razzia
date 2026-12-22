@@ -31,7 +31,7 @@ const QuestionDialog = ({
       </Dialog.Trigger>
 
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/60 data-[state=open]:animate-fade" />
+        <Dialog.Overlay className="fixed inset-0 z-50 bg-white data-[state=open]:animate-fade" />
 
         <Dialog.Content
           aria-describedby={undefined}
@@ -39,7 +39,7 @@ const QuestionDialog = ({
           className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-5 p-4 data-[state=open]:animate-fade"
         >
           {showQuestion ? (
-            <Dialog.Title className="text-center text-2xl font-bold text-white drop-shadow-lg md:text-4xl">
+            <Dialog.Title className="rounded-lg bg-white px-6 py-3 text-center text-2xl font-bold text-black md:text-4xl">
               {question}
             </Dialog.Title>
           ) : (
