@@ -91,6 +91,7 @@ const GameWrapper = ({
   return (
     <section className="relative flex min-h-dvh">
       <GameBackground />
+      <div className="pointer-events-none fixed inset-0 bg-black/75" />
 
       <div className="z-10 flex w-full flex-1 flex-col justify-between">
         {!isConnected && !statusName ? (
